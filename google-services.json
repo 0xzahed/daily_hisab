@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "84763053588",
+    "project_id": "daily-hisab-88fb6",
+    "storage_bucket": "daily-hisab-88fb6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84763053588:android:6e92ae28d797446ed86101",
+        "android_client_info": {
+          "package_name": "com.example.daily_hisab"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "84763053588-optv9924nrfr1ruslo9q81kqm6tfuimq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.daily_hisab",
+            "certificate_hash": "f26e4916c946850d2a9afa68e398e4a945145052"
+          }
+        },
+        {
+          "client_id": "84763053588-b32g574sth58ehb41ah4kk4j887t5pmp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCf4EPOJOSn8aXJQZW0wEYVqZ4cGwOevvw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "84763053588-b32g574sth58ehb41ah4kk4j887t5pmp.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "84763053588-2ppc70c885sn60lbdo4k6ai6jvjc4c44.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.dailyHisab"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
