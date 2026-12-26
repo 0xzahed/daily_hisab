@@ -66,7 +66,7 @@ flutter pub run build_runner build --delete-conflicting-outputs
 
 ## 📄 License
 
-Created for personal use and educational purposes.
+Released under the [MIT License](LICENSE).
 
 ---
 Built with ❤️ using Flutter
